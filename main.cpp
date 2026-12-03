@@ -23,14 +23,36 @@ void text_contains() {
     (void)found;
 }
 
+void digit_sum() {
+    int n = 9081;
+    int total = 0;
+    while (n > 0) {
+        total += n % 10;
+        n /= 10;
+    }
+    (void)total;
+}
+
+void midpoint_value() {
+    int a = 14, b = 30;
+    int mid = (a + b) / 2;
+    (void)mid;
+}
+
 extern "C" int misty_maple();
-extern "C" void silver_haven();
+extern "C" void eager_crescent();
+extern "C" void amber_signal();
 extern "C" void cobalt_haven();
+extern "C" void silver_lantern();
 
 int main() {
     pick_max();
     text_contains();
-    silver_haven();
+    digit_sum();
+    midpoint_value();
+    eager_crescent();
+    amber_signal();
     cobalt_haven();
+    silver_lantern();
     return misty_maple();
 }
